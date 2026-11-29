@@ -2,7 +2,7 @@
 
 One Cordova call to ask whether the person meets an age your app requires.
 
-On Android this uses [@globules-io/cordova-plugin-google-play-age](https://github.com/globules-io/cordova-plugin-google-play-age) (Play Age Signals `0.0.4`). On iOS it uses [@globules-io/cordova-plugin-apple-age-check](https://github.com/globules-io/cordova-plugin-apple-age-check) (Declared Age Range). Those plugins stay separate. This one only answers the age question.
+On Android this uses [@globules-io/cordova-plugin-google-play-age](https://github.com/globules-io/cordova-plugin-google-play-age) (Play Age Signals `0.0.6`). On iOS it uses [@globules-io/cordova-plugin-apple-age-check](https://github.com/globules-io/cordova-plugin-apple-age-check) (Declared Age Range). Those plugins stay separate. This one only answers the age question.
 
 ### Add the plugin
 
